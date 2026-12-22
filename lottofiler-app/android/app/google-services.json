@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "50340430193",
+    "project_id": "lotto-filer",
+    "storage_bucket": "lotto-filer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50340430193:android:b7397da151c367a0d236d0",
+        "android_client_info": {
+          "package_name": "lottofiler.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPVYtO2oHfCMMAACeWxDONR3myx2z-2JE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
